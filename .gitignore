@@ -1,0 +1,33 @@
+# Pracovní / starší poznámky
+Alternativy.md
+soucastky.txt
+soucastkyv2.txt
+
+# Velké zálohy a archivy
+*.rar
+*.7z
+.history/
+
+# KiCad dočasné, zálohové a lokální soubory
+*-backups/
+*.kicad_prl
+*.lck
+~*.lck
+fp-info-cache
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*.000
+*.log
+*.erc
+*.drc
+*.net
+*.xml
+
+# OS / editory
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*

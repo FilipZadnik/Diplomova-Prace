@@ -1,0 +1,25 @@
+Závěrečná práce
+Název:
+Modulární platforma pro vývoj a energetickou analýzu nositelných senzorických zařízení
+Název anglicky:
+Modular Platform for the Development and Energy Analysis of Wearable Sensor Devices
+Typ práce:
+semestrální práce
+Jazyk práce:
+cs
+Osoby
+Vedoucí:
+Ing. Ondřej Krajsa, Ph.D.
+Garant:
+prof. Ing. Jiří Mišurec, CSc.
+
+Zadání
+Cíle, kterých má být dosaženo:
+1) Prostudujte architekturu současných nositelných a nízkopříkonových senzorických zařízení, používaná analogová a digitální senzorová rozhraní, bezdrátovou komunikaci Bluetooth Low Energy a způsoby bateriového napájení. Zaměřte se také na metody měření dynamické spotřeby nízkopříkonových embedded systémů.
+2) Analyzujte požadavky na univerzální testovací platformu a navrhněte její systémovou architekturu. Navrhněte modulární senzorové rozhraní umožňující připojení analogových i digitálních senzorů, programově řízené napájení modulů, přenos dat a synchronizaci měření. Zvolte vhodný mikrokontrolér s podporou Bluetooth Low Energy a USB a navrhněte systém bateriového napájení, nabíjení a řízení spotřeby.
+3) Navrhněte elektrické a mechanické řešení platformy a desku plošných spojů. Realizujte obvody pro vícerozsahové měření proudu, napětí a spotřebované energie s ohledem na široký dynamický rozsah, malý úbytek napětí a požadované časové rozlišení. Navrhněte alespoň jeden demonstrační senzorový modul a připravte výrobní podklady prototypu.
+4) Realizujte a oživte navrženou platformu a vytvořte modulární programové vybavení pro konfiguraci a obsluhu senzorových modulů. Implementujte přenos a záznam dat prostřednictvím USB a Bluetooth Low Energy a způsob snadného začlenění dalších typů senzorů a měřicích modulů.
+5) Navrhněte a implementujte systém pro synchronizovaný záznam senzorových dat, provozních stavů a elektrické spotřeby připojeného zařízení. Realizujte automatické nebo programově řízené přepínání měřicích rozsahů, kalibraci měřicích kanálů a nástroje pro vyhodnocení okamžitého příkonu, energie jednotlivých operací a dlouhodobé energetické bilance zařízení.
+6) Experimentálně ověřte vlastnosti platformy na několika odlišných typech analogových a digitálních senzorů. Stanovte přesnost, rozlišení, dynamický rozsah a časové vlastnosti měření spotřeby a porovnejte výsledky s referenčním měřicím přístrojem. Vyhodnoťte funkčnost komunikačních rozhraní, energetickou režii platformy a její použitelnost pro charakterizaci reálných nositelných zařízení. Zhodnoťte dosažené výsledky a možnosti dalšího rozšíření.
+
+V rámci semestrální práce řešte body 1 až 3.

@@ -1,0 +1,111 @@
+napajeni:
+nPM1300-QEAA-R7
+- 2x buck, 2x load switch/LDO, nabíjení Li-Po, USB-C, Fuel Gauge
+
+mcu:
+nRF54LM20B-QGAA
+- 1,8 V, BLE, HS-USB, Axon NPU (Edge AI)
+- záložní pinově stejná varianta (bez NPU): nRF54LM20A-QGAA
+- alternativa: nRF5340-QKAA-R
+
+akumulator:
+https://www.tme.eu/cz/details/aky-lp503040ntc/akumulatory/akyga-battery/aky0833/
+AKY0833
+Akum: Li-Po; 560mAh; 3,7V; 5x30x40 mm; NTC 10 kΩ, konektor MOLEX 51021-0300
+- tenčí alternativa: LP403040 / LP402535 s NTC
+
+flash pamet (256 Mbit):
+IS25WP256D-JLLE
+- 256 Mbit (32 MiB), 1,8 V, QSPI, DPD ~1 uA
+- alternativa: MX25U25645GZ4I00 nebo W25Q256JW
+
+antena BLE (2,4 GHz):
+2450AT18D0100001E – střed hrany DPS, pi-článek
+- alternativa (rohová, teď ve schématu): 2450AT18A0100001E
+- menší alternativa: TDK ANT016008LCS2442MA1
+
+mereni spotreby (hlavni deska):
+2x INA228AIDGSR (pinově shodná záloha INA237AIDGSR)
+- 20bit I2C měřič proudu, napětí, výkonu a energie
+- U6 = HIGH rozsah (0x40, 0R2 0,5 %, 1 mA - 300 mA)
+- U7 = LOW rozsah (0x41, 22R 0,1 %, 1 uA - 1,86 mA)
+- napájení z VSYS (2,7-5,5 V)
+- alternativa nativně na 1,8 V: 2x INA232AIDDFR
+
+TPS22917DBVR
+- nízkosvodový přemosťovací spínač mezi rozsahy měření proudu HIGH a LOW (svod 10 nA)
+
+BAS116WS
+- ochranná nízkosvodová dioda (svod 3 pA)
+
+senzor na desce:
+LSM6DSV80XTR – pohybový a nárazový senzor (IMU)
+- akcelerometr (±2 až ±16 g) + high-g (±32 až ±80 g)
+- gyroskop (až ±4000 °/s)
+- napájení z VDD (1,8 V), rozhraní I2C, SPI, I3C
+- integrovaný Sensor Fusion a Machine Learning Core
+- alternativa: LSM6DSV320XTR (±320 g) nebo ICM-45686 (nižší spotřeba, bez high-g)
+
+
+
+externi senzory / moduly (přes rozšiřující konektor J5):
+
+24AA02E48T-I/OT – ID EEPROM na externí moduly (I2C 0x50, Pro identifikaci připojených modulů)
+- alternativa: AT24C02D nebo M24C02-F
+
+
+digitalni:
+
+SHT40-AD1B-R2 – teplota a vlhkost (I2C, 0,4 uA)
+- alternativa: SHT45-AD1B-R2 nebo HDC3020DEFR
+
+BMP581 – barometrický tlak (I2C/SPI/I3C, 1,3 uA)
+- alternativa: BMP585 (vodotěsný) nebo LPS22DF
+
+BME688 – kvalita vzduchu (VOC, teplota, vlhkost, tlak)
+- alternativa: SGP41
+
+LIS2MDLTR – magnetometr (I2C/SPI)
+- dostupnější pinově shodná varianta: IIS2MDCTR
+- alternativa: BMM350
+
+LTR-390UV-01 – UV a okolní světlo (I2C)
+- alternativa (jen světlo): OPT3001DNPR / OPT4001
+
+IM72D128V01XTMA1 – MEMS mikrofon (PDM, IP57, 160 uA)
+- alternativa: IM69D130
+
+MAX-M10S-00B + anténa Pulse W3011 – GNSS / GPS (I2C/UART)
+- alternativa: SAM-M10Q-00B nebo MIA-M10Q-00B
+
+
+analogove (SAADC):
+
+NTC 10 kΩ nebo LMT84DCKR – analogové měření teploty
+
+FSR 402 – analogový tlak prstu
+
+TEMT6000 – analogový světelný senzor
+
+TMAG5253 – analogový Hallův senzor (1,65-3,6 V, < 20 nA shutdown, magnetické pole / poloha)
+
+Piezoelektrický snímač (piezo disk / PVDF film) – pasivní detekce vibrací a klepnutí
+
+IM73A135 – analogový MEMS mikrofon (1,52-3,0 V, ~170 uA, IP57, hladina hluku)
+
+
+
+
+volitelne:
+
+NFC
+
+TMP117MAIDRVR – přesná teplota pokožky (±0,1 °C, I2C, 3,5 uA)
+- alternativa: MAX30208CLB+T nebo TMP119AIYBGR
+
+MAX30101EFD+T – srdeční tep a SpO2 (zelená + červená + IR LED na zápěstí)
+- alternativa: MAX30102 (na prst) nebo MAX86141ENP+T
+
+
+chybi dodelat:
+rozšiřující mezzanine konektor J5

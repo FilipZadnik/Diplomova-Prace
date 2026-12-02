@@ -1,0 +1,14 @@
+Podporované PMIC pro dobíjecí baterie jsou nPM1100, nPM1300 a nPM1304.
+
+U nPM1100 psali že je primárně určen pro řady nRF52 a nRF53 a nepodporuje sledování stavu nabití baterie.
+nPM1304 je určen pro malé baterie a má maximální výstupní proud z baterie 100 mA.
+Do práce bych vybral nPM1300 ten má vyšší výstupní proud z baterie až 1 A, má podobné parametry jako nPM1304, oba jsou určeny pro řady 54L.
+
+
+LCSC
+nRF54LM20B: 101-103 business days
+NRF54L15: 6000 očekávané za 3-5 business days
+
+Mouser
+nRF54LM20B: 19 týdnů
+nRF54L15: 2 883 na skladě, 7 000 očekávané 08.01.

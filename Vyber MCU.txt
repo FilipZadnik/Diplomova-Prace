@@ -1,0 +1,51 @@
+nRF54L15
+- 128 MHz Arm Cortex-M33
+- 1,5 MB NVM, 256 KB RAM
+- bez USB rozhraní
+- RX: 3,4 mA, TX: 4,8 mA
+- sleep režimy: 0,7–2,9 µA
+- maximální TX výkon: +7 dBm
+- cena přibližně 93 Kč
+
+nRF54LM20B
+- 128 MHz Arm Cortex-M33
+- Axon NPU pro akceleraci AI
+- 2 MB NVM, 512 KB RAM
+- High-Speed USB
+- RX: 3,3 mA, TX: 5,0 mA
+- sleep režimy: 0,7–4,3 µA
+- maximální TX výkon: +7 dBm (QFN)
+- cena přibližně 126 Kč
+- aktuálně nedostupný, dodání do 19 týdnů
+
+nRF54LM20A
+- 128 MHz Arm Cortex-M33
+- bez Axon NPU
+- 2 MB NVM, 512 KB RAM
+- High-Speed USB
+- RX: 3,3 mA, TX: 5,0 mA
+- sleep režimy: 0,7–4,3 µA
+- maximální TX výkon: +7 dBm (QFN)
+- cena přibližně 113 Kč
+- očekávaná dostupnost 20. 1. 2027
+
+nRF5340
+- dvoujádrová architektura
+- aplikační jádro: 128 MHz Arm Cortex-M33, 1 MB Flash + 512 KB RAM
+- síťové jádro: 64 MHz Arm Cortex-M33, 256 KB Flash + 64 KB RAM
+- USB Full-Speed 12 Mbps
+- RX: 2,7 mA, TX: 3,4 mA
+- System OFF: 0,9 µA
+- System ON: 1,3 µA
+- System ON s RTC síťového jádra: 1,5 µA
+- maximální TX výkon: +3 dBm
+- cena přibližně 184 Kč
+- aktuálně skladem
+
+Nejvíce mě zatím zaujal nRF54LM20B hlavně kvůli Axon NPU pro AI akceleraci, tato verze zatím není dostupná na skladech. 
+Proto mi jako alternativa dává smysl nRF54LM20A, který má skoro stejné parametry, 
+ale bez NPU. Oba jsou nové, mají dobré parametry a nižší cenu.
+Dále mi přišel zajimavý nRF5340 kvůli své dvoujádrové architektuře pro rozdělení aplikace a bezdrátové komunikace.
+
+S pozdravem,
+Filip Žádník.
