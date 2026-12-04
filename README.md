@@ -6,7 +6,7 @@
 | `DP/PDF_EXPORT/` | **Exporty schémat v PDF** (pro rychlé prohlédnutí bez KiCadu) |
 | `Dokumentace/` |  **Datasheety a podklady** k použitým součástkám |
 | `Diplomova_prace_zadani.txt` | Zadání práce |
-| `Vyber MCU.txt`, `porovnani20BaL15.txt`, `soucastky_v3.txt` | Poznámky k výběru MCU a součástek |
+| `Vyber MCU.txt`, `porovnani20BaL15.txt`, `soucastky_v3.txt` | Volba MCU a senzorů |
 
 ---
 
