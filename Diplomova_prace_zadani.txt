@@ -1,17 +1,5 @@
-Závěrečná práce
-Název:
 Modulární platforma pro vývoj a energetickou analýzu nositelných senzorických zařízení
-Název anglicky:
-Modular Platform for the Development and Energy Analysis of Wearable Sensor Devices
-Typ práce:
-semestrální práce
-Jazyk práce:
-cs
-Osoby
-Vedoucí:
-Ing. Ondřej Krajsa, Ph.D.
-Garant:
-prof. Ing. Jiří Mišurec, CSc.
+
 
 Zadání
 Cíle, kterých má být dosaženo:
