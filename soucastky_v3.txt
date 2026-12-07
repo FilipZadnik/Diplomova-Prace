@@ -6,7 +6,6 @@ mcu:
 nRF54LM20B-QGAA
 - 1,8 V, BLE, HS-USB, Axon NPU (Edge AI)
 - záložní pinově stejná varianta (bez NPU): nRF54LM20A-QGAA
-- alternativa: nRF5340-QKAA-R
 
 akumulator:
 https://www.tme.eu/cz/details/aky-lp503040ntc/akumulatory/akyga-battery/aky0833/
@@ -21,7 +20,7 @@ IS25WP256D-JLLE
 
 antena BLE (2,4 GHz):
 2450AT18D0100001E – střed hrany DPS, pi-článek
-- alternativa (rohová, teď ve schématu): 2450AT18A0100001E
+- alternativa (rohová): 2450AT18A0100001E
 - menší alternativa: TDK ANT016008LCS2442MA1
 
 mereni spotreby (hlavni deska):
