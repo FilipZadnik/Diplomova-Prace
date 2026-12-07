@@ -4222,6 +4222,12 @@
 		(uuid "719c479a-7f7e-4a09-a62f-ab1eb143c8e0")
 	)
 	(junction
+		(at 223.52 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "73b716c3-74d0-4a20-bfae-7318224e82ff")
+	)
+	(junction
 		(at 78.74 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5050,6 +5056,16 @@
 			(type default)
 		)
 		(uuid "7f0ce29a-4001-4af9-923d-1ce1d6b61469")
+	)
+	(wire
+		(pts
+			(xy 223.52 132.08) (xy 227.33 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fa6e202-8ca2-445d-aedf-9d555ef8c627")
 	)
 	(wire
 		(pts
@@ -6425,7 +6441,7 @@
 			)
 		)
 	)
-	(global_label "USB_DP"
+	(global_label "USB_D+"
 		(shape bidirectional)
 		(at 91.44 176.53 0)
 		(fields_autoplaced yes)
@@ -6437,7 +6453,7 @@
 		)
 		(uuid "b84d73ca-e2ad-400a-a2fd-be0d8be70c6f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.7428 176.53 0)
+			(at 103.1565 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6665,7 +6681,7 @@
 			)
 		)
 	)
-	(global_label "USB_DM"
+	(global_label "USB_D-"
 		(shape bidirectional)
 		(at 91.44 173.99 0)
 		(fields_autoplaced yes)
@@ -6677,7 +6693,7 @@
 		)
 		(uuid "f19de40b-6c02-4454-9244-11364c6b3b6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.9242 173.99 0)
+			(at 103.1565 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
