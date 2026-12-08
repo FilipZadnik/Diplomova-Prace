@@ -6,6 +6,7 @@ soucastkyv2.txt
 # Velké zálohy a archivy
 *.rar
 *.7z
+*.zip
 .history/
 
 # KiCad dočasné, zálohové a lokální soubory
@@ -38,4 +39,6 @@ Dokumentace/zapojeni_DPS/
 
 # Zálohy
 zalohy/
+text/
+
 
