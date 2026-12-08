@@ -142,8 +142,8 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 22.225 0)
+			(property "Reference" "USB1"
+				(at 0 20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -153,17 +153,18 @@
 				)
 			)
 			(property "Value" "USB_C_Receptacle_USB2.0_16P"
-				(at 0 19.685 0)
+				(at 0 20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at 3.81 0 0)
+			(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+				(at 5.588 25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -174,7 +175,7 @@
 				)
 			)
 			(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-				(at 3.81 0 0)
+				(at 3.302 25.908 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -185,7 +186,7 @@
 				)
 			)
 			(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-				(at 0 0 0)
+				(at -0.508 25.908 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -586,7 +587,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -2.54 180)
+					(at 15.24 2.54 180)
 					(length 5.08)
 					(name "D+"
 						(effects
@@ -604,7 +605,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 2.54 180)
+					(at 15.24 -2.54 180)
 					(length 5.08)
 					(name "D-"
 						(effects
@@ -734,7 +735,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 -5.08 180)
+					(at 15.24 0 180)
 					(length 5.08)
 					(name "D+"
 						(effects
@@ -752,7 +753,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 15.24 0 180)
+					(at 15.24 -5.08 180)
 					(length 5.08)
 					(name "D-"
 						(effects
@@ -4499,16 +4500,6 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 173.99) (xy 91.44 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16733f66-739c-44b7-a9c7-a75b943755d2")
-	)
-	(wire
-		(pts
 			(xy 90.17 113.03) (xy 90.17 114.3)
 		)
 		(stroke
@@ -4636,16 +4627,6 @@
 			(type default)
 		)
 		(uuid "2dc3d52d-5d88-4032-a6ee-3521aa6083ab")
-	)
-	(wire
-		(pts
-			(xy 87.63 176.53) (xy 91.44 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2dd2a254-bd5f-4f6b-bb2f-de3f99811c17")
 	)
 	(wire
 		(pts
@@ -4926,6 +4907,16 @@
 			(type default)
 		)
 		(uuid "6132d17a-b720-47b6-9411-ad2b945da38e")
+	)
+	(wire
+		(pts
+			(xy 87.63 173.99) (xy 100.33 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6170bedd-0f4a-4077-8894-94b404e17acb")
 	)
 	(wire
 		(pts
@@ -5236,6 +5227,16 @@
 			(type default)
 		)
 		(uuid "9c91d48f-c05b-4b17-8b1f-2a3151e6a40a")
+	)
+	(wire
+		(pts
+			(xy 87.63 176.53) (xy 100.33 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ccc3d5f-d7cc-4485-b1ae-47421edd7643")
 	)
 	(wire
 		(pts
@@ -6441,9 +6442,9 @@
 			)
 		)
 	)
-	(global_label "USB_D+"
+	(global_label "USB_D-"
 		(shape bidirectional)
-		(at 91.44 176.53 0)
+		(at 100.33 176.53 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6453,7 +6454,7 @@
 		)
 		(uuid "b84d73ca-e2ad-400a-a2fd-be0d8be70c6f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 103.1565 176.53 0)
+			(at 112.0465 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6681,9 +6682,9 @@
 			)
 		)
 	)
-	(global_label "USB_D-"
+	(global_label "USB_D+"
 		(shape bidirectional)
-		(at 91.44 173.99 0)
+		(at 100.33 173.99 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6693,7 +6694,7 @@
 		)
 		(uuid "f19de40b-6c02-4454-9244-11364c6b3b6e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 103.1565 173.99 0)
+			(at 112.0465 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8047,10 +8048,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "575e9b37-179e-416e-9cdd-4b29a12c66f8")
 		(property "Reference" "U3"
-			(at 84.2011 168.91 0)
+			(at 85.852 178.308 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11271,7 +11271,7 @@
 			)
 		)
 		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
-			(at 44.45 161.29 0)
+			(at 46.228 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11282,7 +11282,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 44.45 161.29 0)
+			(at 43.942 135.382 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11293,7 +11293,7 @@
 			)
 		)
 		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
-			(at 40.64 161.29 0)
+			(at 40.132 135.382 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
